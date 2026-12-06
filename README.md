@@ -41,3 +41,7 @@ BNSS section titles are not recoverable from this extraction (a `heading_hint` i
 streamlit run app.py
 ```
 Tabs: **Ask** (chat with cited sources, filters for act/status, adjustable model/top-k) and **Browse sections** (offline lookup by act + section number or keyword).
+
+
+
+https://indian-law-intelligence.streamlit.app/
